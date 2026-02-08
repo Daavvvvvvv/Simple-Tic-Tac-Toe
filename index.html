@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>Tic Tac Toe</h1>
+      <div class="theme-selector">
+        <select id="theme">
+          <option value="cyberpunk">Cyberpunk</option>
+          <option value="emerald">Emerald</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="mode-container main-modes">
+      <input type="radio" id="two-player" name="mode" value="two-player" checked>
+      <label for="two-player">Local PvP</label>
+      
+      <input type="radio" id="vs-ai" name="mode" value="vs-ai">
+      <label for="vs-ai">Versus AI</label>
+    </div>
+
+    <div id="difficulty-settings" class="mode-container level-selector" style="display: none;">
+      <input type="radio" id="easy" name="difficulty" value="easy">
+      <label for="easy">Easy</label>
+      
+      <input type="radio" id="medium" name="difficulty" value="medium">
+      <label for="medium">Medium</label>
+      
+      <input type="radio" id="hard" name="difficulty" value="hard" checked>
+      <label for="hard">Hard</label>
+    </div>
+
+    <div id="game">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <div class="footer">
+      <p id="status">Player X's turn</p>
+      <button id="restart">Restart Match</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
